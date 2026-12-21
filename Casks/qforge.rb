@@ -1,6 +1,6 @@
 cask "qforge" do
-  version "1.6.3"
-  sha256 "fc003fb8288d8b2b01faf10ee5c9d9ea19138f145b948eccd53a35c253deeaf1"
+  version "1.6.4"
+  sha256 "7c0cdb5fe419265625a9635fae5d9b4f29780c3a4e087154cbcb95cabadefe98"
 
   url "https://github.com/AdarshaGS/QForge-releases/releases/download/v#{version}/QForge.dmg"
   name "QForge"
